@@ -1,0 +1,10 @@
+<h1>All Students</h1>
+
+<a href="/students/add/">Add new student</a>
+
+<ul>
+  {% for student in students %}
+    <li>{{ student.name }} - {{ student.age }} - {{ student.classroom }}</li>
+  {% endfor %}
+</ul>
+<a href="{% url 'logout' %}">Logout</a>
